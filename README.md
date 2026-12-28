@@ -22,6 +22,7 @@
 - [可灵 AI](https://klingai.com/) - 快手系 AI 视频与图像，常与字节 Seed 线对照使用
 - [HappyHourse](https://happyhourse.ai/) - 文生视频、图生视频、图像与参考素材、同步音轨等一站式（Happy Horse 1.0；官网品牌拼写为 HappyHourse）
 - [Runway](https://runwayml.com/) - 文生视频、图生视频与剪辑向工作流（国际产品）
+- [LobbyClip](https://www.lobbyclip.com/) - 两张照片制作 AI 双人短视频；一次性付费 4.99 美元起，生成受服务可用性限制
 - [Replicate](https://replicate.com/) - 云端 API 运行社区多模态模型（图/视频/音频等）
 
 ## AI 辅助编程
